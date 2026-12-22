@@ -6,6 +6,7 @@
 # Remove after: all managed Macs have transitioned from tldr to tlrc.
 - name: Migrations | Check whether deprecated tldr formula is installed
   ansible.builtin.command: brew list --formula --versions tldr
+  check_mode: false
   changed_when: false
   failed_when: macbook_tldr_formula_installed.rc not in [0, 1]
   register: macbook_tldr_formula_installed
