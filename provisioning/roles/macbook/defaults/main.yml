@@ -11,6 +11,9 @@ macbook_macos_iterm2_jobs_to_ignore:
 
 macbook_domain_custom_dns_domains: []
 
+# Set to false to stop Ollama and unregister it from login without uninstalling it.
+macbook_ollama_autostart_enabled: true
+
 # Enable the Time Machine configuration tasks
 macbook_time_machine_enabled: false
 # Manage fixed-path exclusions (Time Machine SkipPaths, tmutil addexclusion -p).

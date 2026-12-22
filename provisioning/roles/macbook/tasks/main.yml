@@ -12,6 +12,9 @@
   community.general.homebrew:
     name: "{{ item.name }}"
   loop: "{{ macbook_homebrew_packages }}"
+- name: Homebrew | Manage Ollama login service
+  ansible.builtin.import_tasks: ollama.yml
+  when: "'ollama' in (macbook_homebrew_packages | map(attribute='name') | list)"
 - name: Install casks
   community.general.homebrew_cask:
     name: "{{ item.name }}"

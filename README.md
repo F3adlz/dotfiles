@@ -3,6 +3,15 @@
 ansible-galaxy collection install --upgrade --requirements-file ~/.dotfiles/provisioning/requirements.yml
 ansible-playbook ~/.dotfiles/provisioning/main.yml
 ```
+
+## Ollama on macOS
+
+Provisioning starts Ollama through Homebrew as the current user and registers
+it to start at login. Models load on demand. To stop the service and disable
+autostart, set `macbook_ollama_autostart_enabled: false` in
+`provisioning/host_vars/localhost/macos.local.yml` and rerun provisioning.
+The formula and downloaded models stay installed.
+
 # Dotfiles
 ## Requirements
 * Antidote (zsh plugin manager)
